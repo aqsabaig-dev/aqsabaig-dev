@@ -1,16 +1,57 @@
-## Hi there 👋
+# Aqsa Baig
 
-<!--
-**aqsabaig-dev/aqsabaig-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Frontend Developer
 
-Here are some ideas to get you started:
+I'm a Software Engineering student with a strong interest in web development. I have developed my frontend development skills through practical projects and am currently expanding my knowledge into backend development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### About Me
+
+- Software Engineering Student
+- Skilled in building responsive and user-friendly web interfaces
+- Currently strengthening my frontend development skills
+- Preparing to expand into backend development
+- Interested in building complete web applications
+- Based in Karachi, Pakistan
+
+### Frontend Development
+
+- HTML5
+- CSS3
+- JavaScript
+- TypeScript
+- React.js
+
+### Programming Languages
+
+- C
+- C++
+- Python
+- Java
+
+### Tools & Technologies
+
+- Git
+- GitHub
+- VS Code
+
+### Currently Learning
+
+- Backend Development
+- Node.js
+- Express.js
+- MongoDB
+- My Sql
+
+
+### Featured Projects
+
+- **Crave & Co.** – Restaurant Website
+- **Eventify** – Event Management Website
+- **E-commerce Store** – React-based online shopping platform
+- **AUREX** – Luxury Watch E-commerce Website
+  
+
+### Connect With Me
+
+- GitHub: [aqsabaig-dev](https://github.com/aqsabaig-dev)
+- LinkedIn: [Aqsa Baig](https://www.linkedin.com/in/aqsa-baig-dev/)
